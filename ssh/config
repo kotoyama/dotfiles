@@ -6,7 +6,7 @@ Include ~/.orbstack/ssh/config
 Host github.com
   IdentityFile ~/.ssh/github
 
-Host rpi4.local
+Host rpi4
   IdentityFile ~/.ssh/rpi4
 
 Host *
