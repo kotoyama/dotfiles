@@ -31,6 +31,7 @@
   "window.nativeTabs": true,
   "window.restoreWindows": "none",
   "window.zoomLevel": 1,
+  "workbench.iconTheme": "vscode-icons",
   "workbench.activityBar.location": "top",
   "workbench.colorTheme": "GitHub Dark Default",
   "workbench.fontAliasing": "auto",
