@@ -7,6 +7,9 @@
 	excludesfile = ~/.gitignore
 	hooksPath = ~/.config/git/hooks
 
+[fetch]
+  prune = true
+
 [alias]
 	undo = reset --soft HEAD~1
 
