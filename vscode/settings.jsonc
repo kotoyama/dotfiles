@@ -25,6 +25,7 @@
   "terminal.integrated.fontSize": 14,
   "terminal.integrated.fontFamily": "MartianMono Nerd Font Mono",
   // workbench
+  "chat.commandCenter.enabled": false,
   "chat.titleBar.openInAgentsWindow.enabled": false,
   "window.commandCenter": false,
   "window.customTitleBarVisibility": "never",
